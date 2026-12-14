@@ -40,7 +40,7 @@ URLS = [
     'https://iptv-epg.org/files/epg-il.xml.gz',
     'http://mains.services/xmltv.php?username=tmo247line&password=65s4d64vgfdfbae4',
     'https://raw.githubusercontent.com/BuddyChewChew/My-Streams/refs/heads/main/Backup/epg.xml',
-    'https://raw.githubusercontent.com/BuddyChewChew/whiplash-epg/main/epg.xml',
+    'https://whiplash.cc/scheds/schedule.xml',
     'https://github.com/BuddyChewChew/tcl-playlist-generator/raw/refs/heads/main/tcl_epg.xml',
     'https://github.com/matthuisman/i.mjh.nz/raw/refs/heads/master/nzau/epg.xml.gz',
     'https://epgshare01.online/epgshare01/epg_ripper_DUMMY_CHANNELS.xml.gz',
